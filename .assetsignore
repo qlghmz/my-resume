@@ -14,5 +14,7 @@ syndicate-out
 README.md
 .env
 .env.*
+/key.txt
+/qkey.txt
 .cloudflare-dns-token
 
