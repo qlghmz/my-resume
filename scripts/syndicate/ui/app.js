@@ -161,21 +161,18 @@
 
   btnPublish.addEventListener("click", async () => {
     const id = postSelect.value;
-    let platformsSel = selectedPlatforms().filter((p) =>
+    const platformsSel = selectedPlatforms().filter((p) =>
       platforms.find((x) => x.id === p && x.autoPublish),
     );
     if (!platformsSel.length) {
-      platformsSel = platforms.filter((p) => p.autoPublish).map((p) => p.id);
-    }
-    if (!id) return;
-    if (!platformsSel.length) {
-      setStatus("没有可自动发布的平台（Dev.to / Qiita）", true);
+      setStatus("请勾选要发布的自动平台", true);
       return;
     }
+    if (!id) return;
     const live = !!optLive?.checked;
     if (
       live &&
-      !confirm("将把勾选的 Dev.to / Qiita 文章设为公开。确认继续？")
+      !confirm(`将把文章发布到：${platformsSel.join("、")}。确认公开？`)
     ) {
       return;
     }

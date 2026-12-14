@@ -12,6 +12,7 @@
 
 - **国内**：默认只生 Markdown（`syndicate-out/`），自行粘贴。
 - **欧美 Dev.to / 日本 Qiita**：支持自动发布（读本地 `.env` token）。默认草稿 / 限定公开；加 `--live` 才公开。
+- **博客园**：目前生成 Markdown；需要先在博客园开通博客，自动发布接口尚未接入。账号中心的个人 Access Token 与 MetaWeblog 令牌是不同的接入方式。
 
 ```text
 # 生成全部平台稿

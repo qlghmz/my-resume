@@ -32,7 +32,7 @@ const MIME = {
 
 function blocked(pathname) {
   const parts = pathname.split("/").filter(Boolean);
-  return parts.some((part) => DENY_DIRS.has(part));
+  return parts.some((part) => DENY_DIRS.has(part) || part.startsWith(".") || /^(q?key\.txt|syndication-platform-status\.md)$/i.test(part));
 }
 
 /** Author-only local UI — never under public site root / CF assets. */

@@ -17,7 +17,7 @@ export const PLATFORMS = [
     region: "cn",
     publish: "metaweblog",
     autoPublish: false,
-    note: "可用 MetaWeblog API 直发；本地默认 dry-run。",
+    note: "先开通博客；目前可生成 Markdown，自动发布尚未接通。",
   },
   {
     id: "juejin",
