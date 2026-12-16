@@ -94,6 +94,7 @@
   });
 
   document.addEventListener("keydown", (e) => {
+    if (e.target.closest?.(".cursor-club-link")) return;
     if (e.key === "ArrowDown" || e.key === "s" || e.key === "S") {
       e.preventDefault();
       paint(current + 1, true);

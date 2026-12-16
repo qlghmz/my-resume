@@ -55,3 +55,7 @@
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: application/xml; charset=UTF-8
   X-Content-Type-Options: nosniff
+
+/cursors/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff

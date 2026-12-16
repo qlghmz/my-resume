@@ -1516,3 +1516,7 @@ body[data-page="resume"] .cv-fade {
   }
   .who h1 { font-size: 2.2rem; }
 }
+
+.cursor-club-link {display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 6px;border-radius:22px;background:#fff;color:#132951;font:700 14px/1.4 system-ui;margin-top:12px;text-decoration:none}
+.cursor-club-link:hover,.cursor-club-link:focus-visible {background:var(--cyan);color:#051832}
+@media(max-height:680px) and (max-width:720px){.cursor-club-link{margin-top:4px;font-size:12px;padding:3px 8px}}
