@@ -95,7 +95,7 @@ export async function syndicatePost(id, options = {}) {
               updatedAt: stamp,
               live,
             };
-            status = pub.published ? "published" : "drafted";
+            status = pub.published === true ? "published" : pub.published === false ? "drafted" : "unverified";
           }
         } catch (err) {
           status = "error";

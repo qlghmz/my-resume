@@ -6,4 +6,7 @@ node_modules/
 .env
 .env.*
 !.env.example
+/key.txt
+/qkey.txt
 syndicate-out/
+/docs/syndication-platform-status.md

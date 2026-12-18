@@ -4,12 +4,15 @@
 
 ## 多平台分发（作者本地工具，不上线）
 
+发布顺序、账号和历史记录见[博客发布记录](scripts/syndicate/PUBLISHING.md)。主站首发后，优先安排 LinkedIn 英文动态，再按题材选择海外博客。
+
 **不是站点功能、不给访客看。** 代码在 `scripts/syndicate/`（部署已 ignore），仅 `npm run dev` 时挂本地路由；线上没有这个页面和 API。
 
 主站文章为原文源，一键生成博客园 / 掘金 / CSDN / Dev.to / Qiita / Medium 稿，文首与文末带主站链接。
 
 - **国内**：默认只生 Markdown（`syndicate-out/`），自行粘贴。
 - **欧美 Dev.to / 日本 Qiita**：支持自动发布（读本地 `.env` token）。默认草稿 / 限定公开；加 `--live` 才公开。
+- **博客园**：目前生成 Markdown；需要先在博客园开通博客，自动发布接口尚未接入。账号中心的个人 Access Token 与 MetaWeblog 令牌是不同的接入方式。
 
 ```text
 # 生成全部平台稿
